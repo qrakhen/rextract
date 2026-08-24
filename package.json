@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/qrakhen/rextract#readme",
   "devDependencies": {
-    "mocha": "^4.0.1"
+    "mocha": "^11.8.0"
   }
 }
